@@ -1,0 +1,5 @@
+Python is easy to learn.
+It is very popular among beginners.
+Many use it for web development.
+Data science often uses Python.
+It has a large community.
